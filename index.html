@@ -787,4 +787,19 @@ bg.onerror=useBg;cable.onerror=hide;
 if(bg.complete&&!bg.naturalWidth)useBg();if(cable.complete&&!cable.naturalWidth)hide();});
 const v=document.getElementById('heroVideo'),p=new Image();p.onerror=()=>{v.poster=F[0]};p.src=v.poster;})();
 </script>
+<style>
+/* Направления: телефон, две равные колонки */
+@media(max-width:600px){
+ #directions{padding:56px 12px}
+ #directions>h2{margin-bottom:22px;font-size:32px}
+ #directions .cats{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;gap:8px}
+ #directions .cats .cat{display:flex;flex-direction:column;justify-content:flex-start;grid-column:span 1;width:100%;min-width:0;min-height:0;border-radius:8px}
+ #directions .cats .cat .ph{flex:0 0 auto;width:100%;height:auto;min-height:0;aspect-ratio:4/3}
+ #directions .cats .cat .ph img{position:absolute;inset:0;width:100%;height:100%;transform:none}
+ #directions .cats .cat:nth-child(n+3):nth-child(-n+7) .ph img{object-fit:contain;padding:4px}
+ #directions .cats .cat>div:last-child{padding:12px 10px 14px;min-width:0}
+ #directions .cats .cat h3{margin:5px 0;font-size:13px;line-height:1.3;overflow-wrap:break-word;hyphens:auto}
+ #directions .cats .cat p{margin:0;font-size:11px;line-height:1.4}
+}
+</style>
 </body></html>
