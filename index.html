@@ -814,4 +814,13 @@ const v=document.getElementById('heroVideo'),p=new Image();p.onerror=()=>{v.post
  #directions .cats .cat p{color:#d5d8da}
 }
 </style>
+<style>
+/* Направления: все карточки одной формы, как 01 */
+@media(min-width:601px){
+ #directions .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #directions .cats .cat{grid-column:span 1;min-height:0;height:100%;justify-content:flex-start}
+ #directions .cats .cat .ph{flex:0 0 auto;width:100%;min-height:0;aspect-ratio:16/9}
+ #directions .cats .cat .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;padding:0;transform:none}
+}
+</style>
 </body></html>
