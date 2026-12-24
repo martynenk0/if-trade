@@ -796,7 +796,6 @@ const v=document.getElementById('heroVideo'),p=new Image();p.onerror=()=>{v.post
  #directions .cats .cat{display:flex;flex-direction:column;justify-content:flex-start;grid-column:span 1;width:100%;min-width:0;min-height:0;border-radius:8px}
  #directions .cats .cat .ph{flex:0 0 auto;width:100%;height:auto;min-height:0;aspect-ratio:4/3}
  #directions .cats .cat .ph img{position:absolute;inset:0;width:100%;height:100%;transform:none}
- #directions .cats .cat:nth-child(n+3):nth-child(-n+7) .ph img{object-fit:contain;padding:4px}
  #directions .cats .cat>div:last-child{padding:12px 10px 14px;min-width:0}
  #directions .cats .cat h3{margin:5px 0;font-size:13px;line-height:1.3;overflow-wrap:break-word;hyphens:auto}
  #directions .cats .cat p{margin:0;font-size:11px;line-height:1.4}
@@ -822,5 +821,16 @@ const v=document.getElementById('heroVideo'),p=new Image();p.onerror=()=>{v.post
  #directions .cats .cat .ph{flex:0 0 auto;width:100%;min-height:0;aspect-ratio:16/9}
  #directions .cats .cat .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;padding:0;transform:none}
 }
+</style>
+<style>
+/* Направления: одинаковые скруглённые углы у всех карточек */
+#directions .cats .cat{border-radius:16px!important;overflow:hidden!important;isolation:isolate;-webkit-clip-path:inset(0 round 16px);clip-path:inset(0 round 16px)}
+#directions .cats .cat .ph{border-radius:0!important;background:#101417}
+#directions .cats .cat .ph img{border-radius:0!important}
+</style>
+<style>
+/* Каталог: скругление как у Направлений */
+#catalog #list .card{border-radius:16px!important;overflow:hidden!important;isolation:isolate;-webkit-clip-path:inset(0 round 16px);clip-path:inset(0 round 16px)}
+#catalog #list .card .ph,#catalog #list .card .ph img{border-radius:0!important}
 </style>
 </body></html>
